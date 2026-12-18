@@ -824,3 +824,4 @@ utc_time,avg_30d_ann_pct,basis_pct,perp_mid,event,assumed_fill,fill_price,fee_us
 2026-09-11T00:28:16+00:00,4.938,-0.0384,76816.0,EXIT,maker@bid,76808.0,0.0,2,-0.0055,7.414,2026-07-20T07:28:35+00:00,1
 2026-09-11T23:10:35+00:00,ERROR,"('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
 2026-12-18T08:01:41+00:00,10.191,0.0937,44862.5,ENTER,maker@ask,44874.0,0.0,500.0,False
+2026-12-18T14:52:58+00:00,10.417,0.0668,44935.5,ACCRUE,6,0.1015,7.5155,0.0937
